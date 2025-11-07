@@ -1,0 +1,36 @@
+Player_Name,Position,Age,Matches_Played,Starts,Min_Played,Goals_Scored,Assists,Goals/Assists,NonPenalty_Goals,Penalty_Kicks_Made,Penalty_Kicks_Attempted,Goals_Per90,Assists_Per90,Goals/Assists_per90,NonPenaltyGoals_Per90,NonPenaltyGoals/Assists_Per90
+Lloris Hugo,GK,34,38,38,"3,420",0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Kane Harry,FW,28,37,36,"3,232",17,9,26,13,4,4,0.47,0.25,0.72,0.36,0.61
+Højbjerg Pierre,MF,25,36,36,"3,196",2,2,4,2,0,0,0.06,0.06,0.11,0.06,0.11
+Dier Eric,DF,27,35,35,"3,071",0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Heung-min Son,"MF,FW",29,35,35,"3,006",23,7,30,23,0,0,0.69,0.21,0.90,0.69,0.90
+Davies Ben,DF,28,29,28,"2,538",1,1,2,1,0,0,0.04,0.04,0.07,0.04,0.07
+Emerson,"DF,MF",22,31,26,"2,286",1,1,2,1,0,0,0.04,0.04,0.08,0.04,0.08
+Reguilón Sergio,"DF,MF",24,25,22,"1,916",2,3,5,2,0,0,0.09,0.14,0.23,0.09,0.23
+Romero Cristian,DF,23,22,21,"1,844",1,0,1,1,0,0,0.05,0.00,0.05,0.05,0.05
+Moura Lucas,"FW,MF",28,34,19,"1,775",2,6,8,2,0,0,0.10,0.30,0.41,0.10,0.41
+Sánchez Davinson,DF,25,23,17,"1,631",2,0,2,2,0,0,0.11,0.00,0.11,0.11,0.11
+Bentancur Rodrigo,MF,24,17,16,"1,361",0,4,4,0,0,0,0.00,0.26,0.26,0.00,0.26
+Skipp Oliver,MF,20,18,14,"1,350",0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Kulusevski Dejan,"MF,FW",21,18,14,"1,261",5,8,13,5,0,0,0.36,0.57,0.93,0.36,0.93
+Sessegnon Ryan,"DF,MF",21,15,13,"1,047",0,2,2,0,0,0,0.00,0.17,0.17,0.00,0.17
+Tanganga Japhet,DF,22,11,10,735,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Winks Harry,MF,25,19,9,912,0,1,1,0,0,0,0.00,0.10,0.10,0.00,0.10
+Doherty Matt,DF,29,15,9,875,2,4,6,2,0,0,0.21,0.41,0.62,0.21,0.62
+Alli Dele,MF,25,10,8,657,1,0,1,0,1,1,0.14,0.00,0.14,0.00,0.00
+Ndombele Tanguy,MF,24,9,6,484,1,1,2,1,0,0,0.19,0.19,0.37,0.19,0.37
+Bergwijn Steven,"FW,MF",23,25,4,565,3,1,4,3,0,0,0.48,0.16,0.64,0.48,0.64
+Lo Celso Giovani,"MF,FW",25,9,2,238,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Gil Bryan,"FW,MF",20,9,0,94,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Rodon Joe,DF,23,3,0,89,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Scarlett Dane,MF,17,1,0,4,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Austin Brandon,GK,22,0,0,,,,,,,,,,,,
+Bowden Jamie,MF,20,0,0,,,,,,,,,,,,
+Craig Matthew,MF,18,0,0,,,,,,,,,,,,
+Devine Alfie,MF,16,0,0,,,,,,,,,,,,
+Gollini Pierluigi,GK,26,0,0,,,,,,,,,,,,
+Lavinier Marcel,DF,20,0,0,,,,,,,,,,,,
+Markanday Dilan,"FW,MF",19,0,0,,,,,,,,,,,,
+Omole Tobi,DF,21,0,0,,,,,,,,,,,,
+Sissoko Moussa,"FW,MF",31,0,0,,,,,,,,,,,,
+White Harvey,MF,19,0,0,,,,,,,,,,,,

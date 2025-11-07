@@ -1,0 +1,381 @@
+Date,Season,HomeTeam,AwayTeam,FTR,y,y_true,y_true_label,pred_int,pred_label,proba_H,proba_D,proba_A,model,split
+2024-08-16,2024-2025,Man United,Fulham,H,0,0,Home,0,Home,0.76111585,0.1281807,0.110703446,best_xgb,test
+2024-08-17,2024-2025,Ipswich,Liverpool,A,2,2,Away,2,Away,0.19029951,0.16079962,0.64890087,best_xgb,test
+2024-08-17,2024-2025,Arsenal,Wolves,H,0,0,Home,0,Home,0.8345629,0.09933465,0.06610245,best_xgb,test
+2024-08-17,2024-2025,Everton,Brighton,A,2,2,Away,2,Away,0.26910067,0.29024383,0.44065544,best_xgb,test
+2024-08-17,2024-2025,Newcastle,Southampton,H,0,0,Home,0,Home,0.60155714,0.30311444,0.09532848,best_xgb,test
+2024-08-17,2024-2025,Nott'm Forest,Bournemouth,D,1,1,Draw,0,Home,0.4343697,0.22914816,0.33648214,best_xgb,test
+2024-08-17,2024-2025,West Ham,Aston Villa,A,2,2,Away,0,Home,0.5216703,0.2619849,0.21634482,best_xgb,test
+2024-08-18,2024-2025,Brentford,Crystal Palace,H,0,0,Home,2,Away,0.19539939,0.3110888,0.49351186,best_xgb,test
+2024-08-18,2024-2025,Chelsea,Man City,A,2,2,Away,2,Away,0.3233277,0.14077379,0.5358985,best_xgb,test
+2024-08-19,2024-2025,Leicester,Tottenham,D,1,1,Draw,2,Away,0.26437664,0.3529033,0.38272008,best_xgb,test
+2024-08-24,2024-2025,Aston Villa,Arsenal,A,2,2,Away,2,Away,0.16755992,0.14364621,0.68879384,best_xgb,test
+2024-08-24,2024-2025,Tottenham,Everton,H,0,0,Home,0,Home,0.67205113,0.1809458,0.14700308,best_xgb,test
+2024-08-24,2024-2025,Southampton,Nott'm Forest,A,2,2,Away,2,Away,0.32758203,0.26927742,0.40314057,best_xgb,test
+2024-08-24,2024-2025,Brighton,Man United,H,0,0,Home,0,Home,0.46309042,0.1861938,0.35071582,best_xgb,test
+2024-08-24,2024-2025,Fulham,Leicester,H,0,0,Home,0,Home,0.44071463,0.17957881,0.3797066,best_xgb,test
+2024-08-24,2024-2025,Crystal Palace,West Ham,A,2,2,Away,0,Home,0.48673007,0.21479034,0.29847962,best_xgb,test
+2024-08-24,2024-2025,Man City,Ipswich,H,0,0,Home,0,Home,0.98947436,0.007451584,0.0030740306,best_xgb,test
+2024-08-25,2024-2025,Wolves,Chelsea,A,2,2,Away,2,Away,0.07618899,0.115644045,0.8081669,best_xgb,test
+2024-08-25,2024-2025,Bournemouth,Newcastle,D,1,1,Draw,2,Away,0.30167437,0.2807502,0.41757548,best_xgb,test
+2024-08-25,2024-2025,Liverpool,Brentford,H,0,0,Home,0,Home,0.822802,0.079790734,0.09740727,best_xgb,test
+2024-08-31,2024-2025,Nott'm Forest,Wolves,D,1,1,Draw,1,Draw,0.37051573,0.46007192,0.16941239,best_xgb,test
+2024-08-31,2024-2025,West Ham,Man City,A,2,2,Away,2,Away,0.08899645,0.27977842,0.63122517,best_xgb,test
+2024-08-31,2024-2025,Leicester,Aston Villa,A,2,2,Away,0,Home,0.58468854,0.113025725,0.30228576,best_xgb,test
+2024-08-31,2024-2025,Ipswich,Fulham,D,1,1,Draw,1,Draw,0.4129406,0.5421906,0.044868775,best_xgb,test
+2024-08-31,2024-2025,Everton,Bournemouth,A,2,2,Away,0,Home,0.41628534,0.1897401,0.39397457,best_xgb,test
+2024-08-31,2024-2025,Brentford,Southampton,H,0,0,Home,0,Home,0.646475,0.24435271,0.109172285,best_xgb,test
+2024-08-31,2024-2025,Arsenal,Brighton,D,1,1,Draw,0,Home,0.84514785,0.043219507,0.11163261,best_xgb,test
+2024-09-01,2024-2025,Chelsea,Crystal Palace,D,1,1,Draw,0,Home,0.65421295,0.19184853,0.15393852,best_xgb,test
+2024-09-01,2024-2025,Newcastle,Tottenham,H,0,0,Home,2,Away,0.1790648,0.31206012,0.5088751,best_xgb,test
+2024-09-01,2024-2025,Man United,Liverpool,A,2,2,Away,2,Away,0.21292482,0.1856852,0.60139,best_xgb,test
+2024-09-14,2024-2025,Bournemouth,Chelsea,A,2,2,Away,2,Away,0.40165246,0.10706129,0.49128622,best_xgb,test
+2024-09-14,2024-2025,Aston Villa,Everton,H,0,0,Home,2,Away,0.34512064,0.24175183,0.41312757,best_xgb,test
+2024-09-14,2024-2025,Man City,Brentford,H,0,0,Home,0,Home,0.9458169,0.044855956,0.009327095,best_xgb,test
+2024-09-14,2024-2025,Liverpool,Nott'm Forest,A,2,2,Away,0,Home,0.93301976,0.048067056,0.018913152,best_xgb,test
+2024-09-14,2024-2025,Fulham,West Ham,D,1,1,Draw,0,Home,0.44049948,0.2127359,0.3467646,best_xgb,test
+2024-09-14,2024-2025,Crystal Palace,Leicester,D,1,1,Draw,0,Home,0.591662,0.24081734,0.16752067,best_xgb,test
+2024-09-14,2024-2025,Brighton,Ipswich,D,1,1,Draw,0,Home,0.77762574,0.14293374,0.07944053,best_xgb,test
+2024-09-14,2024-2025,Southampton,Man United,A,2,2,Away,2,Away,0.23668756,0.290968,0.4723444,best_xgb,test
+2024-09-15,2024-2025,Tottenham,Arsenal,A,2,2,Away,0,Home,0.602118,0.13767627,0.2602057,best_xgb,test
+2024-09-15,2024-2025,Wolves,Newcastle,A,2,2,Away,1,Draw,0.37251863,0.3776468,0.24983455,best_xgb,test
+2024-09-21,2024-2025,Crystal Palace,Man United,D,1,1,Draw,2,Away,0.3879576,0.21021324,0.40182915,best_xgb,test
+2024-09-21,2024-2025,Tottenham,Brentford,H,0,0,Home,0,Home,0.7670391,0.08535728,0.14760359,best_xgb,test
+2024-09-21,2024-2025,Liverpool,Bournemouth,H,0,0,Home,0,Home,0.893571,0.03083449,0.07559449,best_xgb,test
+2024-09-21,2024-2025,Southampton,Ipswich,D,1,1,Draw,0,Home,0.7778106,0.14355716,0.0786322,best_xgb,test
+2024-09-21,2024-2025,Fulham,Newcastle,H,0,0,Home,0,Home,0.5063642,0.1992372,0.2943986,best_xgb,test
+2024-09-21,2024-2025,Aston Villa,Wolves,H,0,0,Home,1,Draw,0.28873515,0.46158934,0.24967548,best_xgb,test
+2024-09-21,2024-2025,West Ham,Chelsea,A,2,2,Away,2,Away,0.20260316,0.162373,0.63502383,best_xgb,test
+2024-09-21,2024-2025,Leicester,Everton,D,1,1,Draw,0,Home,0.6037497,0.18351112,0.21273918,best_xgb,test
+2024-09-22,2024-2025,Brighton,Nott'm Forest,D,1,1,Draw,0,Home,0.62569696,0.15691479,0.21738829,best_xgb,test
+2024-09-22,2024-2025,Man City,Arsenal,D,1,1,Draw,0,Home,0.81606233,0.1703644,0.013573295,best_xgb,test
+2024-09-28,2024-2025,Wolves,Liverpool,A,2,2,Away,2,Away,0.06771484,0.16700347,0.76528174,best_xgb,test
+2024-09-28,2024-2025,Everton,Crystal Palace,H,0,0,Home,0,Home,0.35896266,0.29745087,0.34358653,best_xgb,test
+2024-09-28,2024-2025,Chelsea,Brighton,H,0,0,Home,0,Home,0.62842476,0.151136,0.22043929,best_xgb,test
+2024-09-28,2024-2025,Nott'm Forest,Fulham,A,2,2,Away,0,Home,0.4463432,0.27183408,0.28182268,best_xgb,test
+2024-09-28,2024-2025,Arsenal,Leicester,H,0,0,Home,0,Home,0.6725332,0.11525807,0.21220869,best_xgb,test
+2024-09-28,2024-2025,Newcastle,Man City,D,1,1,Draw,2,Away,0.079701774,0.051488724,0.8688095,best_xgb,test
+2024-09-28,2024-2025,Brentford,West Ham,D,1,1,Draw,0,Home,0.43107414,0.20835903,0.36056688,best_xgb,test
+2024-09-29,2024-2025,Ipswich,Aston Villa,D,1,1,Draw,2,Away,0.26783448,0.32367396,0.4084915,best_xgb,test
+2024-09-29,2024-2025,Man United,Tottenham,A,2,2,Away,2,Away,0.34500492,0.2550498,0.39994523,best_xgb,test
+2024-09-30,2024-2025,Bournemouth,Southampton,H,0,0,Home,0,Home,0.57917744,0.15094198,0.26988056,best_xgb,test
+2024-10-05,2024-2025,Everton,Newcastle,D,1,1,Draw,0,Home,0.499336,0.18011816,0.32054585,best_xgb,test
+2024-10-05,2024-2025,Crystal Palace,Liverpool,A,2,2,Away,2,Away,0.2500763,0.14210373,0.60782,best_xgb,test
+2024-10-05,2024-2025,Arsenal,Southampton,H,0,0,Home,0,Home,0.7264239,0.15135767,0.12221844,best_xgb,test
+2024-10-05,2024-2025,Brentford,Wolves,H,0,0,Home,1,Draw,0.3830965,0.46245,0.1544535,best_xgb,test
+2024-10-05,2024-2025,Leicester,Bournemouth,H,0,0,Home,0,Home,0.5401866,0.14313558,0.31667784,best_xgb,test
+2024-10-05,2024-2025,Man City,Fulham,H,0,0,Home,0,Home,0.95033103,0.032557838,0.017111138,best_xgb,test
+2024-10-05,2024-2025,West Ham,Ipswich,H,0,0,Home,0,Home,0.9121509,0.057175253,0.030673834,best_xgb,test
+2024-10-06,2024-2025,Brighton,Tottenham,H,0,0,Home,2,Away,0.2079028,0.29184064,0.5002566,best_xgb,test
+2024-10-06,2024-2025,Chelsea,Nott'm Forest,D,1,1,Draw,0,Home,0.78763086,0.14646298,0.06590621,best_xgb,test
+2024-10-06,2024-2025,Aston Villa,Man United,D,1,1,Draw,2,Away,0.35567275,0.19672361,0.44760364,best_xgb,test
+2024-10-19,2024-2025,Tottenham,West Ham,H,0,0,Home,0,Home,0.6591063,0.10172578,0.23916788,best_xgb,test
+2024-10-19,2024-2025,Fulham,Aston Villa,A,2,2,Away,0,Home,0.69035316,0.15897352,0.15067334,best_xgb,test
+2024-10-19,2024-2025,Ipswich,Everton,A,2,2,Away,1,Draw,0.16026221,0.5868148,0.25292292,best_xgb,test
+2024-10-19,2024-2025,Man United,Brentford,H,0,0,Home,0,Home,0.601272,0.16088168,0.23784633,best_xgb,test
+2024-10-19,2024-2025,Newcastle,Brighton,A,2,2,Away,2,Away,0.35772586,0.25774026,0.3845339,best_xgb,test
+2024-10-19,2024-2025,Southampton,Leicester,A,2,2,Away,0,Home,0.4611291,0.25332868,0.28554216,best_xgb,test
+2024-10-19,2024-2025,Bournemouth,Arsenal,H,0,0,Home,2,Away,0.31352302,0.09430022,0.5921768,best_xgb,test
+2024-10-20,2024-2025,Wolves,Man City,A,2,2,Away,2,Away,0.078456864,0.09425123,0.82729197,best_xgb,test
+2024-10-20,2024-2025,Liverpool,Chelsea,H,0,0,Home,0,Home,0.53538924,0.35112712,0.11348359,best_xgb,test
+2024-10-21,2024-2025,Nott'm Forest,Crystal Palace,H,0,0,Home,1,Draw,0.19227517,0.61164874,0.19607608,best_xgb,test
+2024-10-25,2024-2025,Leicester,Nott'm Forest,A,2,2,Away,0,Home,0.5970914,0.14410794,0.25880072,best_xgb,test
+2024-10-26,2024-2025,Aston Villa,Bournemouth,D,1,1,Draw,0,Home,0.6946148,0.080640845,0.22474426,best_xgb,test
+2024-10-26,2024-2025,Brentford,Ipswich,H,0,0,Home,0,Home,0.8968203,0.07996911,0.023210593,best_xgb,test
+2024-10-26,2024-2025,Brighton,Wolves,D,1,1,Draw,2,Away,0.23338911,0.31045318,0.45615765,best_xgb,test
+2024-10-26,2024-2025,Man City,Southampton,H,0,0,Home,0,Home,0.8639549,0.115341395,0.020703685,best_xgb,test
+2024-10-26,2024-2025,Everton,Fulham,D,1,1,Draw,0,Home,0.5218055,0.22406068,0.2541338,best_xgb,test
+2024-10-27,2024-2025,Chelsea,Newcastle,H,0,0,Home,0,Home,0.59893423,0.20236556,0.19870017,best_xgb,test
+2024-10-27,2024-2025,Crystal Palace,Tottenham,H,0,0,Home,2,Away,0.23383747,0.21886621,0.5472963,best_xgb,test
+2024-10-27,2024-2025,West Ham,Man United,H,0,0,Home,0,Home,0.3990348,0.22081785,0.38014734,best_xgb,test
+2024-10-27,2024-2025,Arsenal,Liverpool,D,1,1,Draw,0,Home,0.65718853,0.19668022,0.14613129,best_xgb,test
+2024-11-02,2024-2025,Wolves,Crystal Palace,D,1,1,Draw,2,Away,0.26103306,0.22153825,0.5174287,best_xgb,test
+2024-11-02,2024-2025,Southampton,Everton,H,0,0,Home,2,Away,0.22428185,0.31667414,0.459044,best_xgb,test
+2024-11-02,2024-2025,Nott'm Forest,West Ham,H,0,0,Home,0,Home,0.4341944,0.27784586,0.2879597,best_xgb,test
+2024-11-02,2024-2025,Newcastle,Arsenal,H,0,0,Home,0,Home,0.433431,0.16391708,0.40265197,best_xgb,test
+2024-11-02,2024-2025,Ipswich,Leicester,D,1,1,Draw,1,Draw,0.20230748,0.4908962,0.3067963,best_xgb,test
+2024-11-02,2024-2025,Bournemouth,Man City,H,0,0,Home,2,Away,0.057450637,0.14370511,0.7988442,best_xgb,test
+2024-11-02,2024-2025,Liverpool,Brighton,H,0,0,Home,0,Home,0.7366501,0.18765052,0.075699404,best_xgb,test
+2024-11-03,2024-2025,Tottenham,Aston Villa,H,0,0,Home,0,Home,0.65927124,0.08279701,0.25793174,best_xgb,test
+2024-11-03,2024-2025,Man United,Chelsea,D,1,1,Draw,2,Away,0.26081434,0.1835637,0.555622,best_xgb,test
+2024-11-04,2024-2025,Fulham,Brentford,H,0,0,Home,0,Home,0.47981855,0.10441726,0.41576424,best_xgb,test
+2024-11-09,2024-2025,Liverpool,Aston Villa,H,0,0,Home,0,Home,0.70823455,0.083722025,0.20804349,best_xgb,test
+2024-11-09,2024-2025,Brighton,Man City,H,0,0,Home,2,Away,0.07828631,0.22958376,0.69212997,best_xgb,test
+2024-11-09,2024-2025,Wolves,Southampton,H,0,0,Home,1,Draw,0.14956796,0.75646544,0.0939666,best_xgb,test
+2024-11-09,2024-2025,Crystal Palace,Fulham,A,2,2,Away,0,Home,0.6599269,0.08072053,0.25935256,best_xgb,test
+2024-11-09,2024-2025,Brentford,Bournemouth,H,0,0,Home,0,Home,0.4077102,0.29374966,0.2985402,best_xgb,test
+2024-11-09,2024-2025,West Ham,Everton,D,1,1,Draw,0,Home,0.3737836,0.36195096,0.26426545,best_xgb,test
+2024-11-10,2024-2025,Man United,Leicester,H,0,0,Home,0,Home,0.43821138,0.1865882,0.37520042,best_xgb,test
+2024-11-10,2024-2025,Nott'm Forest,Newcastle,A,2,2,Away,0,Home,0.506595,0.20407872,0.28932628,best_xgb,test
+2024-11-10,2024-2025,Tottenham,Ipswich,A,2,2,Away,0,Home,0.9374529,0.035644233,0.026902817,best_xgb,test
+2024-11-10,2024-2025,Chelsea,Arsenal,D,1,1,Draw,0,Home,0.59834546,0.1426588,0.2589957,best_xgb,test
+2024-11-23,2024-2025,Fulham,Wolves,A,2,2,Away,0,Home,0.8497581,0.06473745,0.085504405,best_xgb,test
+2024-11-23,2024-2025,Man City,Tottenham,A,2,2,Away,0,Home,0.6979508,0.21836361,0.08368562,best_xgb,test
+2024-11-23,2024-2025,Everton,Brentford,D,1,1,Draw,0,Home,0.7383177,0.13205422,0.12962808,best_xgb,test
+2024-11-23,2024-2025,Arsenal,Nott'm Forest,H,0,0,Home,0,Home,0.75832045,0.1367644,0.104915164,best_xgb,test
+2024-11-23,2024-2025,Aston Villa,Crystal Palace,D,1,1,Draw,0,Home,0.45928946,0.25418133,0.28652915,best_xgb,test
+2024-11-23,2024-2025,Leicester,Chelsea,A,2,2,Away,2,Away,0.20512456,0.20967169,0.58520377,best_xgb,test
+2024-11-23,2024-2025,Bournemouth,Brighton,A,2,2,Away,0,Home,0.38502622,0.25869414,0.35627964,best_xgb,test
+2024-11-24,2024-2025,Southampton,Liverpool,A,2,2,Away,2,Away,0.16391629,0.13028246,0.70580125,best_xgb,test
+2024-11-24,2024-2025,Ipswich,Man United,D,1,1,Draw,2,Away,0.16364944,0.11049525,0.7258553,best_xgb,test
+2024-11-25,2024-2025,Newcastle,West Ham,A,2,2,Away,0,Home,0.5722516,0.15450867,0.2732397,best_xgb,test
+2024-11-29,2024-2025,Brighton,Southampton,D,1,1,Draw,1,Draw,0.18855385,0.6448452,0.16660096,best_xgb,test
+2024-11-30,2024-2025,Wolves,Bournemouth,A,2,2,Away,0,Home,0.39063722,0.24081017,0.36855257,best_xgb,test
+2024-11-30,2024-2025,Nott'm Forest,Ipswich,H,0,0,Home,0,Home,0.70610845,0.16998215,0.12390939,best_xgb,test
+2024-11-30,2024-2025,West Ham,Arsenal,A,2,2,Away,1,Draw,0.35373625,0.42297125,0.2232925,best_xgb,test
+2024-11-30,2024-2025,Brentford,Leicester,H,0,0,Home,0,Home,0.4732465,0.29689878,0.22985469,best_xgb,test
+2024-11-30,2024-2025,Crystal Palace,Newcastle,D,1,1,Draw,0,Home,0.70640886,0.1533171,0.14027408,best_xgb,test
+2024-12-01,2024-2025,Chelsea,Aston Villa,H,0,0,Home,0,Home,0.4578511,0.1999673,0.34218156,best_xgb,test
+2024-12-01,2024-2025,Man United,Everton,H,0,0,Home,0,Home,0.62191784,0.1513346,0.22674756,best_xgb,test
+2024-12-01,2024-2025,Tottenham,Fulham,D,1,1,Draw,0,Home,0.6062735,0.16523145,0.22849512,best_xgb,test
+2024-12-01,2024-2025,Liverpool,Man City,H,0,0,Home,1,Draw,0.28746983,0.37964654,0.33288366,best_xgb,test
+2024-12-03,2024-2025,Ipswich,Crystal Palace,A,2,2,Away,0,Home,0.37298647,0.31259367,0.31441987,best_xgb,test
+2024-12-03,2024-2025,Leicester,West Ham,H,0,0,Home,0,Home,0.5257339,0.20447172,0.2697944,best_xgb,test
+2024-12-04,2024-2025,Aston Villa,Brentford,H,0,0,Home,0,Home,0.49022588,0.32913905,0.18063508,best_xgb,test
+2024-12-04,2024-2025,Arsenal,Man United,H,0,0,Home,0,Home,0.70298207,0.089664735,0.2073532,best_xgb,test
+2024-12-04,2024-2025,Southampton,Chelsea,A,2,2,Away,2,Away,0.056746542,0.08415237,0.85910106,best_xgb,test
+2024-12-04,2024-2025,Newcastle,Liverpool,D,1,1,Draw,2,Away,0.24448468,0.15546814,0.6000472,best_xgb,test
+2024-12-04,2024-2025,Man City,Nott'm Forest,H,0,0,Home,0,Home,0.9430005,0.031571146,0.025428351,best_xgb,test
+2024-12-04,2024-2025,Everton,Wolves,H,0,0,Home,0,Home,0.5336849,0.12462312,0.341692,best_xgb,test
+2024-12-05,2024-2025,Fulham,Brighton,H,0,0,Home,0,Home,0.46424365,0.33176616,0.20399019,best_xgb,test
+2024-12-05,2024-2025,Bournemouth,Tottenham,H,0,0,Home,2,Away,0.33904377,0.14643818,0.514518,best_xgb,test
+2024-12-07,2024-2025,Aston Villa,Southampton,H,0,0,Home,0,Home,0.4896579,0.34730834,0.16303368,best_xgb,test
+2024-12-07,2024-2025,Brentford,Newcastle,H,0,0,Home,0,Home,0.44095203,0.34122518,0.21782282,best_xgb,test
+2024-12-07,2024-2025,Crystal Palace,Man City,D,1,1,Draw,2,Away,0.12632261,0.100803085,0.77287436,best_xgb,test
+2024-12-07,2024-2025,Man United,Nott'm Forest,A,2,2,Away,0,Home,0.6010951,0.22181569,0.1770892,best_xgb,test
+2024-12-08,2024-2025,Tottenham,Chelsea,A,2,2,Away,0,Home,0.40374562,0.23454818,0.3617062,best_xgb,test
+2024-12-08,2024-2025,Leicester,Brighton,D,1,1,Draw,2,Away,0.2925546,0.31707776,0.3903677,best_xgb,test
+2024-12-08,2024-2025,Fulham,Arsenal,D,1,1,Draw,2,Away,0.3778923,0.1347088,0.48739892,best_xgb,test
+2024-12-08,2024-2025,Ipswich,Bournemouth,A,2,2,Away,0,Home,0.53294754,0.16659355,0.3004589,best_xgb,test
+2024-12-09,2024-2025,West Ham,Wolves,H,0,0,Home,0,Home,0.6071836,0.27029243,0.12252397,best_xgb,test
+2024-12-14,2024-2025,Nott'm Forest,Aston Villa,H,0,0,Home,1,Draw,0.28227448,0.4033232,0.31440234,best_xgb,test
+2024-12-14,2024-2025,Arsenal,Everton,D,1,1,Draw,0,Home,0.57332826,0.2261889,0.2004828,best_xgb,test
+2024-12-14,2024-2025,Liverpool,Fulham,D,1,1,Draw,0,Home,0.6921112,0.13805118,0.16983761,best_xgb,test
+2024-12-14,2024-2025,Newcastle,Leicester,H,0,0,Home,0,Home,0.46173227,0.21734817,0.32091954,best_xgb,test
+2024-12-14,2024-2025,Wolves,Ipswich,A,2,2,Away,0,Home,0.58869517,0.25808275,0.15322214,best_xgb,test
+2024-12-15,2024-2025,Southampton,Tottenham,A,2,2,Away,2,Away,0.080258556,0.23264684,0.6870946,best_xgb,test
+2024-12-15,2024-2025,Chelsea,Brentford,H,0,0,Home,0,Home,0.8243552,0.090191506,0.08545329,best_xgb,test
+2024-12-15,2024-2025,Brighton,Crystal Palace,A,2,2,Away,0,Home,0.47965503,0.21009044,0.31025457,best_xgb,test
+2024-12-15,2024-2025,Man City,Man United,A,2,2,Away,0,Home,0.75734586,0.18108338,0.061570782,best_xgb,test
+2024-12-16,2024-2025,Bournemouth,West Ham,D,1,1,Draw,0,Home,0.485924,0.12325484,0.39082116,best_xgb,test
+2024-12-21,2024-2025,Aston Villa,Man City,H,0,0,Home,2,Away,0.29077032,0.19237311,0.51685655,best_xgb,test
+2024-12-21,2024-2025,Brentford,Nott'm Forest,A,2,2,Away,0,Home,0.50996566,0.22772463,0.26230973,best_xgb,test
+2024-12-21,2024-2025,Ipswich,Newcastle,A,2,2,Away,2,Away,0.24297848,0.1671376,0.5898839,best_xgb,test
+2024-12-21,2024-2025,West Ham,Brighton,D,1,1,Draw,1,Draw,0.41667828,0.49638632,0.086935356,best_xgb,test
+2024-12-21,2024-2025,Crystal Palace,Arsenal,A,2,2,Away,2,Away,0.114906654,0.09580152,0.78929186,best_xgb,test
+2024-12-22,2024-2025,Tottenham,Liverpool,A,2,2,Away,0,Home,0.5016519,0.26169384,0.2366543,best_xgb,test
+2024-12-22,2024-2025,Man United,Bournemouth,A,2,2,Away,0,Home,0.5118808,0.15812922,0.3299899,best_xgb,test
+2024-12-22,2024-2025,Everton,Chelsea,D,1,1,Draw,2,Away,0.13034554,0.38792676,0.48172772,best_xgb,test
+2024-12-22,2024-2025,Fulham,Southampton,D,1,1,Draw,0,Home,0.59876406,0.26245284,0.13878313,best_xgb,test
+2024-12-22,2024-2025,Leicester,Wolves,A,2,2,Away,0,Home,0.3934693,0.34091696,0.2656137,best_xgb,test
+2024-12-26,2024-2025,Liverpool,Leicester,H,0,0,Home,0,Home,0.95610607,0.039746154,0.004147756,best_xgb,test
+2024-12-26,2024-2025,Man City,Everton,D,1,1,Draw,0,Home,0.90012425,0.060579125,0.03929662,best_xgb,test
+2024-12-26,2024-2025,Bournemouth,Crystal Palace,D,1,1,Draw,0,Home,0.41111246,0.27082494,0.31806257,best_xgb,test
+2024-12-26,2024-2025,Chelsea,Fulham,A,2,2,Away,0,Home,0.7878282,0.12845911,0.08371269,best_xgb,test
+2024-12-26,2024-2025,Newcastle,Aston Villa,H,0,0,Home,0,Home,0.6025016,0.19004987,0.20744854,best_xgb,test
+2024-12-26,2024-2025,Nott'm Forest,Tottenham,H,0,0,Home,2,Away,0.24992608,0.16732876,0.58274513,best_xgb,test
+2024-12-26,2024-2025,Southampton,West Ham,A,2,2,Away,2,Away,0.12797897,0.19298641,0.67903465,best_xgb,test
+2024-12-26,2024-2025,Wolves,Man United,H,0,0,Home,2,Away,0.30304328,0.2590897,0.43786696,best_xgb,test
+2024-12-27,2024-2025,Arsenal,Ipswich,H,0,0,Home,0,Home,0.87645733,0.055931807,0.06761087,best_xgb,test
+2024-12-27,2024-2025,Brighton,Brentford,D,1,1,Draw,0,Home,0.73231477,0.08276175,0.18492343,best_xgb,test
+2024-12-29,2024-2025,Leicester,Man City,A,2,2,Away,2,Away,0.09317153,0.11886746,0.78796107,best_xgb,test
+2024-12-29,2024-2025,Crystal Palace,Southampton,H,0,0,Home,0,Home,0.59989697,0.22589791,0.17420506,best_xgb,test
+2024-12-29,2024-2025,Everton,Nott'm Forest,A,2,2,Away,0,Home,0.5827804,0.2092912,0.20792834,best_xgb,test
+2024-12-29,2024-2025,Fulham,Bournemouth,D,1,1,Draw,0,Home,0.41300675,0.2532675,0.3337257,best_xgb,test
+2024-12-29,2024-2025,Tottenham,Wolves,D,1,1,Draw,0,Home,0.6801105,0.06828156,0.25160798,best_xgb,test
+2024-12-29,2024-2025,West Ham,Liverpool,A,2,2,Away,0,Home,0.57918286,0.25672027,0.1640969,best_xgb,test
+2024-12-30,2024-2025,Aston Villa,Brighton,D,1,1,Draw,0,Home,0.4855953,0.28765625,0.22674851,best_xgb,test
+2024-12-30,2024-2025,Ipswich,Chelsea,H,0,0,Home,2,Away,0.33552524,0.21081108,0.45366374,best_xgb,test
+2024-12-30,2024-2025,Man United,Newcastle,A,2,2,Away,0,Home,0.41793516,0.35154447,0.23052034,best_xgb,test
+2025-01-01,2024-2025,Brentford,Arsenal,A,2,2,Away,2,Away,0.1157571,0.16903648,0.71520644,best_xgb,test
+2025-01-04,2024-2025,Brighton,Arsenal,D,1,1,Draw,0,Home,0.44228327,0.1201198,0.4375969,best_xgb,test
+2025-01-04,2024-2025,Southampton,Brentford,A,2,2,Away,0,Home,0.48828134,0.21134529,0.30037335,best_xgb,test
+2025-01-04,2024-2025,Man City,West Ham,H,0,0,Home,0,Home,0.9367585,0.025352852,0.037888624,best_xgb,test
+2025-01-04,2024-2025,Tottenham,Newcastle,A,2,2,Away,0,Home,0.5200534,0.18166472,0.29828194,best_xgb,test
+2025-01-04,2024-2025,Bournemouth,Everton,H,0,0,Home,0,Home,0.51983523,0.2238686,0.25629616,best_xgb,test
+2025-01-04,2024-2025,Aston Villa,Leicester,H,0,0,Home,0,Home,0.62641776,0.29580048,0.07778175,best_xgb,test
+2025-01-04,2024-2025,Crystal Palace,Chelsea,D,1,1,Draw,0,Home,0.47118086,0.078876786,0.44994235,best_xgb,test
+2025-01-05,2024-2025,Fulham,Ipswich,D,1,1,Draw,0,Home,0.6095548,0.23723437,0.15321085,best_xgb,test
+2025-01-05,2024-2025,Liverpool,Man United,D,1,1,Draw,0,Home,0.9077836,0.07188112,0.02033525,best_xgb,test
+2025-01-06,2024-2025,Wolves,Nott'm Forest,A,2,2,Away,0,Home,0.45586902,0.42290294,0.12122801,best_xgb,test
+2025-01-14,2024-2025,Nott'm Forest,Liverpool,D,1,1,Draw,2,Away,0.23661886,0.18511765,0.57826346,best_xgb,test
+2025-01-14,2024-2025,West Ham,Fulham,H,0,0,Home,0,Home,0.43900278,0.2705921,0.29040512,best_xgb,test
+2025-01-14,2024-2025,Chelsea,Bournemouth,D,1,1,Draw,0,Home,0.6465406,0.06809807,0.28536135,best_xgb,test
+2025-01-14,2024-2025,Brentford,Man City,D,1,1,Draw,2,Away,0.15889622,0.06197725,0.7791266,best_xgb,test
+2025-01-15,2024-2025,Everton,Aston Villa,A,2,2,Away,0,Home,0.608912,0.16344158,0.2276464,best_xgb,test
+2025-01-15,2024-2025,Leicester,Crystal Palace,A,2,2,Away,0,Home,0.42113143,0.29874107,0.2801275,best_xgb,test
+2025-01-15,2024-2025,Newcastle,Wolves,H,0,0,Home,0,Home,0.58989894,0.23663849,0.17346257,best_xgb,test
+2025-01-15,2024-2025,Arsenal,Tottenham,H,0,0,Home,0,Home,0.6232267,0.12272303,0.2540503,best_xgb,test
+2025-01-16,2024-2025,Ipswich,Brighton,A,2,2,Away,1,Draw,0.16528152,0.44825903,0.38645947,best_xgb,test
+2025-01-16,2024-2025,Man United,Southampton,H,0,0,Home,0,Home,0.67454666,0.1373571,0.18809627,best_xgb,test
+2025-01-18,2024-2025,Arsenal,Aston Villa,D,1,1,Draw,0,Home,0.808473,0.10268378,0.08884329,best_xgb,test
+2025-01-18,2024-2025,West Ham,Crystal Palace,A,2,2,Away,2,Away,0.38844493,0.17506787,0.4364872,best_xgb,test
+2025-01-18,2024-2025,Brentford,Liverpool,A,2,2,Away,2,Away,0.16554984,0.22616628,0.6082839,best_xgb,test
+2025-01-18,2024-2025,Newcastle,Bournemouth,A,2,2,Away,0,Home,0.68840146,0.120978564,0.19061998,best_xgb,test
+2025-01-18,2024-2025,Leicester,Fulham,A,2,2,Away,0,Home,0.37249598,0.29137546,0.33612862,best_xgb,test
+2025-01-19,2024-2025,Everton,Tottenham,H,0,0,Home,0,Home,0.46428755,0.18094768,0.35476476,best_xgb,test
+2025-01-19,2024-2025,Man United,Brighton,A,2,2,Away,0,Home,0.64096665,0.099836044,0.25919732,best_xgb,test
+2025-01-19,2024-2025,Nott'm Forest,Southampton,H,0,0,Home,1,Draw,0.26783565,0.50655854,0.2256058,best_xgb,test
+2025-01-19,2024-2025,Ipswich,Man City,A,2,2,Away,2,Away,0.024296142,0.049823787,0.92588013,best_xgb,test
+2025-01-20,2024-2025,Chelsea,Wolves,H,0,0,Home,0,Home,0.66170967,0.06479041,0.27349988,best_xgb,test
+2025-01-25,2024-2025,Man City,Chelsea,H,0,0,Home,0,Home,0.76141846,0.2153063,0.023275217,best_xgb,test
+2025-01-25,2024-2025,Wolves,Arsenal,A,2,2,Away,2,Away,0.26413983,0.16981648,0.5660437,best_xgb,test
+2025-01-25,2024-2025,Southampton,Newcastle,A,2,2,Away,0,Home,0.3913047,0.29424682,0.31444848,best_xgb,test
+2025-01-25,2024-2025,Brighton,Everton,A,2,2,Away,0,Home,0.43002436,0.22394559,0.34603006,best_xgb,test
+2025-01-25,2024-2025,Bournemouth,Nott'm Forest,H,0,0,Home,0,Home,0.54076666,0.3729998,0.08623354,best_xgb,test
+2025-01-25,2024-2025,Liverpool,Ipswich,H,0,0,Home,0,Home,0.97621924,0.018102022,0.0056787613,best_xgb,test
+2025-01-26,2024-2025,Crystal Palace,Brentford,A,2,2,Away,2,Away,0.44431266,0.100777626,0.45490968,best_xgb,test
+2025-01-26,2024-2025,Tottenham,Leicester,A,2,2,Away,0,Home,0.7985323,0.088300034,0.11316767,best_xgb,test
+2025-01-26,2024-2025,Aston Villa,West Ham,D,1,1,Draw,0,Home,0.7013651,0.109944955,0.18868995,best_xgb,test
+2025-01-26,2024-2025,Fulham,Man United,A,2,2,Away,0,Home,0.5231189,0.13239117,0.34448993,best_xgb,test
+2025-02-01,2024-2025,Ipswich,Southampton,A,2,2,Away,1,Draw,0.19014771,0.6297296,0.18012266,best_xgb,test
+2025-02-01,2024-2025,Wolves,Aston Villa,H,0,0,Home,0,Home,0.52599543,0.22835678,0.24564779,best_xgb,test
+2025-02-01,2024-2025,Newcastle,Fulham,A,2,2,Away,0,Home,0.49634278,0.17552148,0.32813573,best_xgb,test
+2025-02-01,2024-2025,Everton,Leicester,H,0,0,Home,0,Home,0.4287115,0.24378502,0.32750353,best_xgb,test
+2025-02-01,2024-2025,Bournemouth,Liverpool,A,2,2,Away,2,Away,0.096606925,0.16665763,0.73673546,best_xgb,test
+2025-02-01,2024-2025,Nott'm Forest,Brighton,H,0,0,Home,1,Draw,0.24896815,0.50463665,0.24639525,best_xgb,test
+2025-02-02,2024-2025,Brentford,Tottenham,A,2,2,Away,0,Home,0.5097474,0.348173,0.14207962,best_xgb,test
+2025-02-02,2024-2025,Man United,Crystal Palace,A,2,2,Away,0,Home,0.5258423,0.21926714,0.25489053,best_xgb,test
+2025-02-02,2024-2025,Arsenal,Man City,H,0,0,Home,2,Away,0.20923069,0.076274425,0.7144949,best_xgb,test
+2025-02-03,2024-2025,Chelsea,West Ham,H,0,0,Home,0,Home,0.92328966,0.03852402,0.038186293,best_xgb,test
+2025-02-12,2024-2025,Everton,Liverpool,D,1,1,Draw,2,Away,0.33103424,0.21048886,0.45847687,best_xgb,test
+2025-02-14,2024-2025,Brighton,Chelsea,H,0,0,Home,2,Away,0.14513227,0.11136872,0.74349904,best_xgb,test
+2025-02-15,2024-2025,West Ham,Brentford,A,2,2,Away,2,Away,0.26680857,0.14945059,0.5837409,best_xgb,test
+2025-02-15,2024-2025,Crystal Palace,Everton,A,2,2,Away,0,Home,0.6047428,0.20795126,0.1873059,best_xgb,test
+2025-02-15,2024-2025,Man City,Newcastle,H,0,0,Home,0,Home,0.9417222,0.054229356,0.004048439,best_xgb,test
+2025-02-15,2024-2025,Southampton,Bournemouth,A,2,2,Away,0,Home,0.37646303,0.2732278,0.3503092,best_xgb,test
+2025-02-15,2024-2025,Fulham,Nott'm Forest,H,0,0,Home,0,Home,0.5853427,0.20023784,0.21441948,best_xgb,test
+2025-02-15,2024-2025,Aston Villa,Ipswich,D,1,1,Draw,0,Home,0.8114151,0.13225406,0.056330808,best_xgb,test
+2025-02-15,2024-2025,Leicester,Arsenal,A,2,2,Away,2,Away,0.310704,0.16569114,0.52360487,best_xgb,test
+2025-02-16,2024-2025,Liverpool,Wolves,H,0,0,Home,0,Home,0.71165854,0.07453236,0.21380915,best_xgb,test
+2025-02-16,2024-2025,Tottenham,Man United,H,0,0,Home,0,Home,0.7868241,0.08933328,0.12384262,best_xgb,test
+2025-02-19,2024-2025,Aston Villa,Liverpool,D,1,1,Draw,2,Away,0.37443388,0.23933034,0.38623574,best_xgb,test
+2025-02-21,2024-2025,Leicester,Brentford,A,2,2,Away,0,Home,0.5076242,0.14308615,0.34928963,best_xgb,test
+2025-02-22,2024-2025,Aston Villa,Chelsea,H,0,0,Home,2,Away,0.32518458,0.19221827,0.4825971,best_xgb,test
+2025-02-22,2024-2025,Southampton,Brighton,A,2,2,Away,0,Home,0.5316244,0.2086942,0.2596814,best_xgb,test
+2025-02-22,2024-2025,Fulham,Crystal Palace,A,2,2,Away,0,Home,0.53532755,0.2417695,0.22290298,best_xgb,test
+2025-02-22,2024-2025,Ipswich,Tottenham,A,2,2,Away,2,Away,0.1093968,0.30370295,0.5869003,best_xgb,test
+2025-02-22,2024-2025,Arsenal,West Ham,A,2,2,Away,0,Home,0.8233506,0.09302449,0.08362489,best_xgb,test
+2025-02-22,2024-2025,Everton,Man United,D,1,1,Draw,0,Home,0.36242452,0.27868998,0.3588855,best_xgb,test
+2025-02-22,2024-2025,Bournemouth,Wolves,A,2,2,Away,2,Away,0.1856521,0.36791706,0.44643086,best_xgb,test
+2025-02-23,2024-2025,Newcastle,Nott'm Forest,H,0,0,Home,0,Home,0.49030536,0.28484026,0.22485434,best_xgb,test
+2025-02-23,2024-2025,Man City,Liverpool,A,2,2,Away,0,Home,0.80386573,0.17881633,0.017317988,best_xgb,test
+2025-02-25,2024-2025,Brighton,Bournemouth,H,0,0,Home,0,Home,0.6990346,0.1356026,0.1653628,best_xgb,test
+2025-02-25,2024-2025,Crystal Palace,Aston Villa,H,0,0,Home,0,Home,0.5871954,0.18969138,0.22311316,best_xgb,test
+2025-02-25,2024-2025,Wolves,Fulham,A,2,2,Away,0,Home,0.40290973,0.3142949,0.28279534,best_xgb,test
+2025-02-25,2024-2025,Chelsea,Southampton,H,0,0,Home,0,Home,0.6904893,0.20437528,0.105135456,best_xgb,test
+2025-02-26,2024-2025,Tottenham,Man City,A,2,2,Away,2,Away,0.3436829,0.10082773,0.5554894,best_xgb,test
+2025-02-26,2024-2025,Liverpool,Newcastle,H,0,0,Home,0,Home,0.78823817,0.19553803,0.016223842,best_xgb,test
+2025-02-26,2024-2025,Nott'm Forest,Arsenal,D,1,1,Draw,2,Away,0.11471674,0.18777567,0.6975076,best_xgb,test
+2025-02-26,2024-2025,Brentford,Everton,D,1,1,Draw,0,Home,0.48011047,0.22277981,0.29710975,best_xgb,test
+2025-02-26,2024-2025,Man United,Ipswich,H,0,0,Home,0,Home,0.8017856,0.09708684,0.101127565,best_xgb,test
+2025-02-27,2024-2025,West Ham,Leicester,H,0,0,Home,0,Home,0.6192456,0.1589093,0.22184514,best_xgb,test
+2025-03-08,2024-2025,Nott'm Forest,Man City,H,0,0,Home,2,Away,0.10588039,0.0723226,0.821797,best_xgb,test
+2025-03-08,2024-2025,Brighton,Fulham,H,0,0,Home,0,Home,0.4795425,0.19578457,0.32467294,best_xgb,test
+2025-03-08,2024-2025,Crystal Palace,Ipswich,H,0,0,Home,0,Home,0.90519494,0.06338395,0.031421088,best_xgb,test
+2025-03-08,2024-2025,Liverpool,Southampton,H,0,0,Home,0,Home,0.7805544,0.17685387,0.042591754,best_xgb,test
+2025-03-08,2024-2025,Brentford,Aston Villa,A,2,2,Away,2,Away,0.30787182,0.27190256,0.42022562,best_xgb,test
+2025-03-08,2024-2025,Wolves,Everton,D,1,1,Draw,0,Home,0.4383668,0.2811603,0.28047296,best_xgb,test
+2025-03-09,2024-2025,Chelsea,Leicester,H,0,0,Home,0,Home,0.80659544,0.091581374,0.101823166,best_xgb,test
+2025-03-09,2024-2025,Tottenham,Bournemouth,D,1,1,Draw,0,Home,0.788042,0.07159554,0.14036243,best_xgb,test
+2025-03-09,2024-2025,Man United,Arsenal,D,1,1,Draw,0,Home,0.5187988,0.16612393,0.31507722,best_xgb,test
+2025-03-10,2024-2025,West Ham,Newcastle,A,2,2,Away,0,Home,0.6612007,0.14416139,0.19463795,best_xgb,test
+2025-03-15,2024-2025,Man City,Brighton,D,1,1,Draw,0,Home,0.8334209,0.11360714,0.05297193,best_xgb,test
+2025-03-15,2024-2025,Southampton,Wolves,A,2,2,Away,2,Away,0.22956078,0.14123753,0.6292017,best_xgb,test
+2025-03-15,2024-2025,Everton,West Ham,D,1,1,Draw,0,Home,0.4947172,0.10097353,0.40430924,best_xgb,test
+2025-03-15,2024-2025,Ipswich,Nott'm Forest,A,2,2,Away,1,Draw,0.18857348,0.46090195,0.35052454,best_xgb,test
+2025-03-15,2024-2025,Bournemouth,Brentford,A,2,2,Away,0,Home,0.3945202,0.23486045,0.3706194,best_xgb,test
+2025-03-16,2024-2025,Leicester,Man United,A,2,2,Away,0,Home,0.39570203,0.25470474,0.3495932,best_xgb,test
+2025-03-16,2024-2025,Arsenal,Chelsea,H,0,0,Home,0,Home,0.60132754,0.15596426,0.24270819,best_xgb,test
+2025-03-16,2024-2025,Fulham,Tottenham,H,0,0,Home,2,Away,0.23859935,0.24592449,0.51547617,best_xgb,test
+2025-04-01,2024-2025,Nott'm Forest,Man United,H,0,0,Home,2,Away,0.21892257,0.3400866,0.44099084,best_xgb,test
+2025-04-01,2024-2025,Wolves,West Ham,H,0,0,Home,0,Home,0.68034047,0.10704944,0.2126101,best_xgb,test
+2025-04-01,2024-2025,Arsenal,Fulham,H,0,0,Home,0,Home,0.6924251,0.14712448,0.16045046,best_xgb,test
+2025-04-02,2024-2025,Bournemouth,Ipswich,A,2,2,Away,0,Home,0.6432209,0.21493013,0.14184895,best_xgb,test
+2025-04-02,2024-2025,Brighton,Aston Villa,A,2,2,Away,2,Away,0.25803244,0.18106769,0.5608999,best_xgb,test
+2025-04-02,2024-2025,Man City,Leicester,H,0,0,Home,0,Home,0.9466884,0.03258595,0.02072559,best_xgb,test
+2025-04-02,2024-2025,Newcastle,Brentford,H,0,0,Home,0,Home,0.60142237,0.20353304,0.1950446,best_xgb,test
+2025-04-02,2024-2025,Southampton,Crystal Palace,D,1,1,Draw,2,Away,0.35269505,0.18018392,0.4671211,best_xgb,test
+2025-04-02,2024-2025,Liverpool,Everton,H,0,0,Home,0,Home,0.81957954,0.14946349,0.030956997,best_xgb,test
+2025-04-03,2024-2025,Chelsea,Tottenham,H,0,0,Home,0,Home,0.61746264,0.13091882,0.2516186,best_xgb,test
+2025-04-05,2024-2025,Aston Villa,Nott'm Forest,H,0,0,Home,1,Draw,0.4367039,0.47483048,0.0884656,best_xgb,test
+2025-04-05,2024-2025,West Ham,Bournemouth,D,1,1,Draw,0,Home,0.7450008,0.062881745,0.19211747,best_xgb,test
+2025-04-05,2024-2025,Crystal Palace,Brighton,H,0,0,Home,0,Home,0.526379,0.22034027,0.25328073,best_xgb,test
+2025-04-05,2024-2025,Everton,Arsenal,D,1,1,Draw,2,Away,0.37191775,0.14527047,0.4828118,best_xgb,test
+2025-04-05,2024-2025,Ipswich,Wolves,A,2,2,Away,1,Draw,0.24472931,0.52516335,0.23010732,best_xgb,test
+2025-04-06,2024-2025,Brentford,Chelsea,D,1,1,Draw,2,Away,0.1544243,0.35593876,0.4896369,best_xgb,test
+2025-04-06,2024-2025,Fulham,Liverpool,H,0,0,Home,2,Away,0.27104625,0.19731851,0.5316353,best_xgb,test
+2025-04-06,2024-2025,Tottenham,Southampton,H,0,0,Home,0,Home,0.710117,0.15023685,0.13964619,best_xgb,test
+2025-04-06,2024-2025,Man United,Man City,D,1,1,Draw,2,Away,0.40568832,0.07573988,0.5185718,best_xgb,test
+2025-04-07,2024-2025,Leicester,Newcastle,A,2,2,Away,0,Home,0.47148716,0.20405748,0.3244554,best_xgb,test
+2025-04-12,2024-2025,Arsenal,Brentford,D,1,1,Draw,0,Home,0.80106574,0.06569051,0.13324381,best_xgb,test
+2025-04-12,2024-2025,Southampton,Aston Villa,A,2,2,Away,0,Home,0.47274354,0.08586822,0.44138822,best_xgb,test
+2025-04-12,2024-2025,Brighton,Leicester,D,1,1,Draw,0,Home,0.6619947,0.11625886,0.22174643,best_xgb,test
+2025-04-12,2024-2025,Man City,Crystal Palace,H,0,0,Home,0,Home,0.698652,0.14059779,0.16075021,best_xgb,test
+2025-04-12,2024-2025,Nott'm Forest,Everton,A,2,2,Away,1,Draw,0.3157832,0.39483958,0.2893772,best_xgb,test
+2025-04-13,2024-2025,Chelsea,Ipswich,D,1,1,Draw,0,Home,0.96741986,0.012046488,0.020533698,best_xgb,test
+2025-04-13,2024-2025,Liverpool,West Ham,H,0,0,Home,0,Home,0.81298447,0.0762238,0.110791735,best_xgb,test
+2025-04-13,2024-2025,Wolves,Tottenham,H,0,0,Home,2,Away,0.36335474,0.22987412,0.40677115,best_xgb,test
+2025-04-13,2024-2025,Newcastle,Man United,H,0,0,Home,0,Home,0.43803912,0.1758029,0.38615796,best_xgb,test
+2025-04-14,2024-2025,Bournemouth,Fulham,H,0,0,Home,0,Home,0.5309052,0.22096156,0.24813324,best_xgb,test
+2025-04-16,2024-2025,Newcastle,Crystal Palace,H,0,0,Home,0,Home,0.47152478,0.324136,0.20433918,best_xgb,test
+2025-04-19,2024-2025,Brentford,Brighton,H,0,0,Home,2,Away,0.31852987,0.2808388,0.40063137,best_xgb,test
+2025-04-19,2024-2025,Crystal Palace,Bournemouth,D,1,1,Draw,0,Home,0.6036556,0.15895736,0.23738706,best_xgb,test
+2025-04-19,2024-2025,Everton,Man City,A,2,2,Away,2,Away,0.3028068,0.08556054,0.61163265,best_xgb,test
+2025-04-19,2024-2025,West Ham,Southampton,D,1,1,Draw,1,Draw,0.34194914,0.46594334,0.19210759,best_xgb,test
+2025-04-19,2024-2025,Aston Villa,Newcastle,H,0,0,Home,2,Away,0.33003137,0.30369133,0.36627728,best_xgb,test
+2025-04-20,2024-2025,Man United,Wolves,A,2,2,Away,0,Home,0.5693168,0.17938447,0.25129867,best_xgb,test
+2025-04-20,2024-2025,Leicester,Liverpool,A,2,2,Away,2,Away,0.21041982,0.22931018,0.56027,best_xgb,test
+2025-04-20,2024-2025,Fulham,Chelsea,A,2,2,Away,2,Away,0.13034101,0.26060376,0.6090552,best_xgb,test
+2025-04-20,2024-2025,Ipswich,Arsenal,A,2,2,Away,2,Away,0.21247852,0.14741372,0.64010775,best_xgb,test
+2025-04-21,2024-2025,Tottenham,Nott'm Forest,A,2,2,Away,0,Home,0.7951725,0.09429346,0.11053405,best_xgb,test
+2025-04-22,2024-2025,Man City,Aston Villa,H,0,0,Home,0,Home,0.77244574,0.18017651,0.047377754,best_xgb,test
+2025-04-23,2024-2025,Arsenal,Crystal Palace,D,1,1,Draw,0,Home,0.834236,0.07771657,0.08804741,best_xgb,test
+2025-04-26,2024-2025,Wolves,Leicester,H,0,0,Home,0,Home,0.45750552,0.16600999,0.3764845,best_xgb,test
+2025-04-26,2024-2025,Southampton,Fulham,A,2,2,Away,0,Home,0.5216035,0.18299095,0.29540548,best_xgb,test
+2025-04-26,2024-2025,Chelsea,Everton,H,0,0,Home,0,Home,0.73250866,0.11335133,0.15414,best_xgb,test
+2025-04-26,2024-2025,Brighton,West Ham,H,0,0,Home,0,Home,0.45077893,0.2565265,0.29269454,best_xgb,test
+2025-04-26,2024-2025,Newcastle,Ipswich,H,0,0,Home,0,Home,0.9067971,0.043540563,0.04966228,best_xgb,test
+2025-04-27,2024-2025,Bournemouth,Man United,D,1,1,Draw,2,Away,0.39505765,0.14696448,0.4579779,best_xgb,test
+2025-04-27,2024-2025,Liverpool,Tottenham,H,0,0,Home,0,Home,0.47652647,0.21420898,0.30926454,best_xgb,test
+2025-05-01,2024-2025,Nott'm Forest,Brentford,A,2,2,Away,1,Draw,0.35277826,0.479513,0.16770877,best_xgb,test
+2025-05-02,2024-2025,Man City,Wolves,H,0,0,Home,0,Home,0.84085506,0.10974305,0.049401864,best_xgb,test
+2025-05-03,2024-2025,Aston Villa,Fulham,H,0,0,Home,0,Home,0.5315823,0.11930425,0.34911346,best_xgb,test
+2025-05-03,2024-2025,Everton,Ipswich,D,1,1,Draw,0,Home,0.79894817,0.07335919,0.12769264,best_xgb,test
+2025-05-03,2024-2025,Arsenal,Bournemouth,A,2,2,Away,0,Home,0.8512062,0.041600995,0.10719282,best_xgb,test
+2025-05-03,2024-2025,Leicester,Southampton,H,0,0,Home,0,Home,0.48276567,0.2772465,0.23998776,best_xgb,test
+2025-05-04,2024-2025,Brentford,Man United,H,0,0,Home,2,Away,0.32482216,0.22581674,0.4493611,best_xgb,test
+2025-05-04,2024-2025,Brighton,Newcastle,D,1,1,Draw,2,Away,0.24229632,0.35243624,0.40526745,best_xgb,test
+2025-05-04,2024-2025,West Ham,Tottenham,D,1,1,Draw,0,Home,0.39820942,0.34996217,0.25182843,best_xgb,test
+2025-05-04,2024-2025,Chelsea,Liverpool,H,0,0,Home,0,Home,0.6227634,0.2750947,0.1021419,best_xgb,test
+2025-05-05,2024-2025,Crystal Palace,Nott'm Forest,D,1,1,Draw,0,Home,0.52023816,0.34113365,0.13862818,best_xgb,test
+2025-05-10,2024-2025,Wolves,Brighton,A,2,2,Away,0,Home,0.56351995,0.15521184,0.2812682,best_xgb,test
+2025-05-10,2024-2025,Bournemouth,Aston Villa,A,2,2,Away,2,Away,0.35030195,0.13661134,0.51308674,best_xgb,test
+2025-05-10,2024-2025,Southampton,Man City,D,1,1,Draw,2,Away,0.1486647,0.17063732,0.680698,best_xgb,test
+2025-05-10,2024-2025,Fulham,Everton,A,2,2,Away,0,Home,0.6517948,0.19512516,0.15308002,best_xgb,test
+2025-05-10,2024-2025,Ipswich,Brentford,A,2,2,Away,1,Draw,0.10769943,0.79914385,0.09315677,best_xgb,test
+2025-05-11,2024-2025,Newcastle,Chelsea,H,0,0,Home,2,Away,0.26884225,0.22832996,0.50282776,best_xgb,test
+2025-05-11,2024-2025,Man United,West Ham,A,2,2,Away,0,Home,0.78223115,0.111133374,0.106635496,best_xgb,test
+2025-05-11,2024-2025,Nott'm Forest,Leicester,D,1,1,Draw,0,Home,0.4958068,0.25316852,0.25102466,best_xgb,test
+2025-05-11,2024-2025,Tottenham,Crystal Palace,A,2,2,Away,0,Home,0.74819493,0.060256563,0.19154853,best_xgb,test
+2025-05-11,2024-2025,Liverpool,Arsenal,D,1,1,Draw,0,Home,0.6011538,0.23060438,0.16824183,best_xgb,test
+2025-05-16,2024-2025,Chelsea,Man United,H,0,0,Home,0,Home,0.6203711,0.25473946,0.124889396,best_xgb,test
+2025-05-16,2024-2025,Aston Villa,Tottenham,H,0,0,Home,0,Home,0.40824163,0.22745568,0.3643027,best_xgb,test
+2025-05-18,2024-2025,Everton,Southampton,H,0,0,Home,0,Home,0.5511296,0.33693233,0.11193805,best_xgb,test
+2025-05-18,2024-2025,West Ham,Nott'm Forest,A,2,2,Away,2,Away,0.3385661,0.3183257,0.34310818,best_xgb,test
+2025-05-18,2024-2025,Brentford,Fulham,A,2,2,Away,2,Away,0.24277149,0.32327843,0.43395,best_xgb,test
+2025-05-18,2024-2025,Leicester,Ipswich,H,0,0,Home,0,Home,0.86929995,0.07372479,0.056975294,best_xgb,test
+2025-05-18,2024-2025,Arsenal,Newcastle,H,0,0,Home,0,Home,0.79638046,0.06288534,0.14073423,best_xgb,test
+2025-05-19,2024-2025,Brighton,Liverpool,H,0,0,Home,2,Away,0.1752631,0.23424828,0.5904886,best_xgb,test
+2025-05-20,2024-2025,Man City,Bournemouth,H,0,0,Home,0,Home,0.93319196,0.029068593,0.037739456,best_xgb,test
+2025-05-20,2024-2025,Crystal Palace,Wolves,H,0,0,Home,0,Home,0.48321024,0.17429136,0.34249842,best_xgb,test
+2025-05-25,2024-2025,Nott'm Forest,Chelsea,A,2,2,Away,2,Away,0.28489885,0.22798088,0.48712024,best_xgb,test
+2025-05-25,2024-2025,Newcastle,Everton,A,2,2,Away,0,Home,0.6980801,0.11473077,0.1871891,best_xgb,test
+2025-05-25,2024-2025,Southampton,Arsenal,A,2,2,Away,2,Away,0.08201833,0.17791614,0.7400655,best_xgb,test
+2025-05-25,2024-2025,Man United,Aston Villa,H,0,0,Home,0,Home,0.7066114,0.135981,0.15740764,best_xgb,test
+2025-05-25,2024-2025,Tottenham,Brighton,A,2,2,Away,0,Home,0.5836147,0.102855876,0.31352943,best_xgb,test
+2025-05-25,2024-2025,Ipswich,West Ham,A,2,2,Away,1,Draw,0.12870263,0.7293204,0.14197703,best_xgb,test
+2025-05-25,2024-2025,Fulham,Man City,A,2,2,Away,2,Away,0.0704307,0.07801171,0.8515576,best_xgb,test
+2025-05-25,2024-2025,Bournemouth,Leicester,H,0,0,Home,1,Draw,0.37943026,0.391877,0.22869277,best_xgb,test
+2025-05-25,2024-2025,Liverpool,Crystal Palace,D,1,1,Draw,0,Home,0.7002787,0.08254857,0.21717273,best_xgb,test
+2025-05-25,2024-2025,Wolves,Brentford,D,1,1,Draw,0,Home,0.49692577,0.26999882,0.23307541,best_xgb,test

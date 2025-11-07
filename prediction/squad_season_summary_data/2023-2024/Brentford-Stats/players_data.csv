@@ -1,0 +1,40 @@
+Player_Name,Position,Age,Matches_Played,Starts,Min_Played,Goals_Scored,Assists,Goals/Assists,NonPenalty_Goals,Penalty_Kicks_Made,Penalty_Kicks_Attempted,Goals_Per90,Assists_Per90,Goals/Assists_per90,NonPenaltyGoals_Per90,NonPenaltyGoals/Assists_Per90
+Flekken Mark,GK,30,37,37,"3,285",0,1,1,0,0,0,0.00,0.03,0.03,0.00,0.03
+Janelt Vitaly,"MF,DF",25,38,37,"3,054",1,3,4,1,0,0,0.03,0.09,0.12,0.03,0.12
+Nørgaard Christian,MF,29,31,30,"2,505",2,1,3,2,0,0,0.07,0.04,0.11,0.07,0.11
+Collins Nathan,DF,22,32,29,"2,652",1,1,2,1,0,0,0.03,0.03,0.07,0.03,0.07
+Wissa Yoane,FW,26,34,29,"2,493",12,3,15,12,0,0,0.43,0.11,0.54,0.43,0.54
+Pinnock Ethan,DF,30,29,28,"2,521",2,0,2,2,0,0,0.07,0.00,0.07,0.07,0.07
+Jensen Mathias,MF,27,32,27,"2,204",3,3,6,3,0,0,0.12,0.12,0.25,0.12,0.25
+Roerslev Mads,DF,24,34,22,"1,985",1,2,3,1,0,0,0.05,0.09,0.14,0.05,0.14
+Mbeumo Bryan,FW,23,25,22,"1,960",9,6,15,6,3,3,0.41,0.28,0.69,0.28,0.55
+Ajer Kristoffer,DF,25,28,21,"1,832",2,1,3,2,0,0,0.10,0.05,0.15,0.10,0.15
+Toney Ivan,FW,27,17,16,"1,450",4,2,6,4,0,0,0.25,0.12,0.37,0.25,0.37
+Lewis-Potter Keane,"FW,DF",22,30,15,"1,441",3,1,4,3,0,0,0.19,0.06,0.25,0.19,0.25
+Mee Ben,DF,33,16,15,"1,272",2,0,2,2,0,0,0.14,0.00,0.14,0.14,0.14
+Reguilón Sergio,DF,26,16,14,"1,118",0,4,4,0,0,0,0.00,0.32,0.32,0.00,0.32
+Maupay Neal,FW,26,29,13,"1,321",6,3,9,6,0,0,0.41,0.20,0.61,0.41,0.61
+Jørgensen Mathias,DF,33,14,12,"1,087",1,0,1,1,0,0,0.08,0.00,0.08,0.08,0.08
+Onyeka Frank,MF,25,26,11,"1,161",1,2,3,1,0,0,0.08,0.16,0.23,0.08,0.23
+Hickey Aaron,DF,21,9,9,713,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Damsgaard Mikkel,MF,23,23,7,842,0,2,2,0,0,0,0.00,0.21,0.21,0.00,0.21
+Ghoddos Saman,DF,29,19,7,739,1,0,1,1,0,0,0.12,0.00,0.12,0.12,0.12
+Yarmoliuk Yehor,MF,19,27,6,688,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Henry Rico,DF,26,5,5,401,0,1,1,0,0,0,0.00,0.22,0.22,0.00,0.22
+Schade Kevin,"FW,MF",21,11,3,333,2,1,3,2,0,0,0.54,0.27,0.81,0.54,0.81
+Baptiste Shandon,MF,25,10,2,229,1,1,2,1,0,0,0.39,0.39,0.79,0.39,0.79
+Strakosha Thomas,GK,28,2,1,135,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Olakigbe Michael,"DF,FW",19,8,0,59,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Dasilva Josh,"DF,FW",24,3,0,24,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Peart-Harris Myles,"DF,MF",20,3,0,13,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Adedokun Val,FW,20,0,0,,,,,,,,,,,,
+Angelini Vincent,GK,19,0,0,,,,,,,,,,,,
+Arthur Benjamin,DF,17,0,0,,,,,,,,,,,,
+Balcombe Ellery,GK,23,0,0,,,,,,,,,,,,
+Brierley Ethan,MF,19,0,0,,,,,,,,,,,,
+Emre Konak Yunus,MF,17,0,0,,,,,,,,,,,,
+Fredrick Benjamin,DF,18,0,0,,,,,,,,,,,,
+Goode Charlie,DF,27,0,0,,,,,,,,,,,,
+Jisoo Kim,DF,18,0,0,,,,,,,,,,,,
+Rafn Valdimarsson Hákon,GK,21,0,0,,,,,,,,,,,,
+Trevitt Ryan,MF,20,0,0,,,,,,,,,,,,

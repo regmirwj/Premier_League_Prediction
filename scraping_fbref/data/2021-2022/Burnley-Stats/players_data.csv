@@ -1,0 +1,33 @@
+Player_Name,Position,Age,Matches_Played,Starts,Min_Played,Goals_Scored,Assists,Goals/Assists,NonPenalty_Goals,Penalty_Kicks_Made,Penalty_Kicks_Attempted,Goals_Per90,Assists_Per90,Goals/Assists_per90,NonPenaltyGoals_Per90,NonPenaltyGoals/Assists_Per90
+Pope Nick,GK,29,36,36,"3,240",0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+McNeil Dwight,MF,21,38,35,"3,107",0,1,1,0,0,0,0.00,0.03,0.03,0.00,0.03
+Tarkowski James,DF,28,35,35,"3,106",1,2,3,1,0,0,0.03,0.06,0.09,0.03,0.09
+Brownhill Josh,MF,25,35,32,"2,955",2,3,5,2,0,0,0.06,0.09,0.15,0.06,0.15
+Taylor Charlie,DF,27,31,30,"2,731",0,3,3,0,0,0,0.00,0.10,0.10,0.00,0.10
+Westwood Ashley,MF,31,27,26,"2,287",0,3,3,0,0,0,0.00,0.12,0.12,0.00,0.12
+Mee Ben,DF,31,21,21,"1,839",3,0,3,3,0,0,0.15,0.00,0.15,0.15,0.15
+Cornet Maxwel,"FW,MF",24,26,21,"1,766",9,1,10,9,0,1,0.46,0.05,0.51,0.46,0.51
+Lowton Matthew,DF,32,25,20,"1,772",1,2,3,1,0,0,0.05,0.10,0.15,0.05,0.15
+Cork Jack,MF,32,20,20,"1,670",1,0,1,1,0,0,0.05,0.00,0.05,0.05,0.05
+Roberts Connor,DF,25,21,19,"1,692",1,1,2,1,0,0,0.05,0.05,0.11,0.05,0.11
+Collins Nathan,DF,20,19,18,"1,670",2,0,2,2,0,0,0.11,0.00,0.11,0.11,0.11
+Lennon Aaron,"MF,FW",34,28,17,"1,551",2,0,2,2,0,0,0.12,0.00,0.12,0.12,0.12
+Weghorst Wout,FW,28,20,17,"1,450",2,3,5,2,0,0,0.12,0.19,0.31,0.12,0.31
+Wood Chris,FW,29,17,17,"1,367",3,0,3,3,0,0,0.20,0.00,0.20,0.20,0.20
+Rodriguez Jay,FW,32,29,13,"1,382",2,2,4,2,0,0,0.13,0.13,0.26,0.13,0.26
+Berg Guðmundsson Jóhann,MF,30,18,13,"1,102",0,1,1,0,0,0,0.00,0.08,0.08,0.00,0.08
+Barnes Ashley,FW,31,23,8,808,1,0,1,0,1,1,0.11,0.00,0.11,0.00,0.00
+Pieters Erik,DF,32,12,8,730,0,1,1,0,0,0,0.00,0.12,0.12,0.00,0.12
+Vydra Matěj,FW,29,22,5,679,2,3,5,2,0,0,0.27,0.40,0.66,0.27,0.66
+Long Kevin,DF,30,6,4,410,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Hennessey Wayne,GK,34,2,2,180,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Stephens Dale,MF,32,3,1,124,0,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+Bardsley Phil,DF,36,0,0,,,,,,,,,,,,
+Costelloe Dara,"FW,MF",18,0,0,,,,,,,,,,,,
+Dodgson Owen,"DF,MF",18,0,0,,,,,,,,,,,,
+Gomez Mancini Anthony,MF,20,0,0,,,,,,,,,,,,
+McGlynn Joseph,MF,18,0,0,,,,,,,,,,,,
+Norris Will,GK,27,0,0,,,,,,,,,,,,
+Richardson Lewis,FW,18,0,0,,,,,,,,,,,,
+Thomas Bobby,DF,,0,0,,,,,,,,,,,,
+Waller Sam,GK,17,0,0,,,,,,,,,,,,
